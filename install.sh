@@ -285,7 +285,7 @@ mv -f /etc/bash.bashrc.2 /etc/bash.bashrc
 [[ -d ${SCPinstal} ]] && rm -rf ${SCPinstal}
 
 msg -bar2
-msg -verd "  ✅ INSTALACIÓN COMPLETADA - LACASITA BYPASS"
+msg -verd "  ✅ INSTALACIÓN COMPLETADA - MX-New-Game"
 msg -bar2
 
 install_fim
