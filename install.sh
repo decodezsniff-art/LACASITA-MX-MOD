@@ -11,7 +11,7 @@ fi
 trap "CTRL_C" INT TERM EXIT
 
 # --- REPO BYPASS ---
-REPO="https://raw.githubusercontent.com/DarkFull0726/LACASITA-bypass/main"
+REPO="https://raw.githubusercontent.com/decodezsniff-art/LACASITA-MX-MOD/main"
 SCPdir="/etc/VPS-MX"
 SCPinstal="$HOME/install"
 SCPusr="${SCPdir}/controlador"
