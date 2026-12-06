@@ -1,8 +1,6 @@
 # LACASITA V12XB — Bypass violado Edition
 
-Panel de administración VPS **sin verificación de key**. Versión completamente independiente, todos los archivos alojados en este repo.
-
-violado por t.me/DarkZFull
+Panel de administración VPS **sin verificación de key**. Versión completamente independiente, todos los archivos alojados en este repositorio
 
 ---
 
